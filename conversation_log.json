@@ -1,0 +1,34 @@
+[
+  {
+    "session_id": "a3d5fb75",
+    "timestamp": "2026-04-24T10:11:52.499344",
+    "user_message": "How do I connect my bank account?",
+    "answer": "You can connect your bank account under **Settings > Connections**. We use Plaid, a secure third-party bank aggregator, to handle the connection. Your data is encrypted and never sold to third parties, and you can revoke the connection anytime from the same menu.",
+    "confidence": "high",
+    "escalated": false
+  },
+  {
+    "session_id": "a3d5fb75",
+    "timestamp": "2026-04-24T10:12:09.308320",
+    "user_message": "Can you help me negotiate my rent down?",
+    "answer": "That's outside what I can help with \u2014 SaveSmart focuses on money-saving recommendations through the app (like local deals, gas, and groceries), but we don't offer rent negotiation services or advice.\n\nIf you'd like, I can help you with anything related to the SaveSmart app, such as setting up recommendations, tracking your savings, or managing your subscription.",
+    "confidence": "high",
+    "escalated": false
+  },
+  {
+    "session_id": "068ebc46",
+    "timestamp": "2026-04-24T10:15:11.685763",
+    "user_message": "How do I connect my bank account?",
+    "answer": "You can connect your bank account easily! Just head to **Settings > Connections** in the app. We use Plaid, a secure third-party bank aggregator, to handle the connection safely. Your data is encrypted and never sold to third parties.\n\nYou can also revoke the connection at any time from the same menu if you ever change your mind.",
+    "confidence": "high",
+    "escalated": false
+  },
+  {
+    "session_id": "068ebc46",
+    "timestamp": "2026-04-24T10:15:31.149921",
+    "user_message": "Can you help me negotiate my rent down?",
+    "answer": "That's outside of what I'm able to help with here \u2014 SaveSmart focuses on money-saving recommendations within the app, and rent negotiation isn't something I'm equipped to advise on. I'll pass this along to someone who may be better suited to help, or you may want to consult a tenant rights resource or housing counselor in your area.\n\nIs there anything about the SaveSmart app itself I can help you with?",
+    "confidence": "high",
+    "escalated": true
+  }
+]

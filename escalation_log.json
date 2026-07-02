@@ -1,0 +1,20 @@
+[
+  {
+    "ticket_id": "ESC-20260424101534",
+    "timestamp": "2026-04-24T10:15:34.538274",
+    "reason": "Rent negotiation is outside the scope of the SaveSmart app and not covered in the knowledge base",
+    "summary": "The customer initially asked how to connect their bank account and was provided instructions to do so via Settings > Connections using Plaid. They have now shifted topics entirely and are asking for help negotiating their rent down, which appears to be outside the scope of the previous support context.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "How do I connect my bank account?"
+      },
+      {
+        "role": "assistant",
+        "content": "You can connect your bank account easily! Just head to **Settings > Connections** in the app. We use Plaid, a secure third-party bank aggregator, to handle the connection safely. Your data is encrypted and never sold to third parties.\n\nYou can also revoke the connection at any time from the same menu if you ever change your mind."
+      }
+    ],
+    "latest_message": "Can you help me negotiate my rent down?",
+    "status": "open"
+  }
+]
